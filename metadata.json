@@ -1,0 +1,6 @@
+{
+  "name": "GS WORK",
+  "description": "Ultra-premium, luxury digital services marketplace platform for global clients and sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
